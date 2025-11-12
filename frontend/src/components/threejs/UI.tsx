@@ -78,6 +78,7 @@ export function UI({
                   {storyPoints[activeIndex].title}
                 </h2>
                 <button
+                  aria-label="Fechar"
                   onClick={onClosePopup}
                   className="text-2xl text-gray-500 hover:text-gray-800"
                 >
